@@ -6,7 +6,8 @@ Build (from repo root): `dts devel build -H autobotXX.local -f --pull`
 After successful build you will get: `Final image name: duckietown/template-ros-core:<branch_name>-arm32v7` -- remember it.
 
 ### Debug
-You can change code in container and run it without rebuild image. Of course, it works only for files that do not require processing at the image building step (.launch, .py, .sh, ...).
+You can change code in container and run it without rebuild image. Of course, it works only for files that do not require processing at the image building step (.launch, .py, .sh, ...).  
+**Note:**  This method does not allow making changes in the `dt-core` package without rebuilding the image.
 
 `dts devel run -M -s -f -H autobotXX --`
 
